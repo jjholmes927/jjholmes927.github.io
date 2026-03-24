@@ -1,22 +1,26 @@
 <name value="Joel Holmes">
 
-    <mainOccupation value="Problem Solver - Software Engineer">
+    <mainOccupation value="Lead Product Engineer">
     <secondOccupation value="Bedroom guitarist">
 
-    <availability *ngif="Oppourtunity === exciting">Available to work on exciting projects</availability>
+    <currentRole *ngif="Beam === awesome">Building AI-powered products for social care at Beam</currentRole>
 
     <div class="Personal Summary">
         <p>
-            Always open to collaborating on new and exciting opportunities.
+            Product-focused, customer-obsessed engineering lead with a track record of
+            architecting 0-1 AI solutions and scaling high-traffic platforms.
 
             Things that are important to me:
                 - Working on exciting challenging ambiguous problems.
                 - An environment that provides autonomy/trust along with space for growth.
                 - 'Product Engineering' style roles where being close to the end customer/problems is encouraged and
                   prioritised.
-                - I'm interested in products powered by AI.
+                - Building products powered by AI.
+                - Shipping fast and learning from real users.
         </p>
     </div>
+
+    <sideProject *ngif="freeTime === true">nevermissabeat.co.uk 🎸</sideProject>
 
     <wantToKnowMore *ngif="interested === true"> Please check out my contact information below, CV can be sent on request</wantToKnowMore>
 </name>
