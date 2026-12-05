@@ -3,7 +3,7 @@
 ## Project Structure & Module Organization
 - Root pages: `index.html`, `summary.html` (primary entry points).
 - Styles: `css/styles.css`.
-- Scripts: `js/scripts.js`, `js/Timeline.js` (component-style JS).
+- Scripts: `js/scripts.js` (waveform timeline).
 - Assets: images in `assets/img/` and a few at root (e.g., `JoelHolmesProfilePic.jpeg`, `summary.jpeg`).
 - GitHub Pages: `_config.yml` configures the site; `CNAME` sets the custom domain.
 
