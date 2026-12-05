@@ -33,11 +33,17 @@
       </div>
     </header>
 
-    <section class="stats" aria-label="Highlights">
-      <div class="stat"><strong>5 weeks</strong><span>Interpret, from idea to production</span></div>
-      <div class="stat"><strong>35k+</strong><span>interpreted minutes a month, 40+ languages</span></div>
-      <div class="stat"><strong>800k+</strong><span>AI scribe recordings a month, up from 800</span></div>
-      <div class="stat"><strong>156k+</strong><span>AI reports generated with Magic Reports</span></div>
+    <section class="highlights" aria-labelledby="hits-title">
+      <div class="section-head">
+        <h2 id="hits-title">Greatest hits</h2>
+        <p>Career highlights, from 0 → 1 to 10 → 100.</p>
+      </div>
+      <div class="stats">
+      <div class="stat"><em class="stage">0 → 1</em><strong>5 weeks</strong><span>Interpret, idea to production. Now 40k+ minutes a month in 50+ languages, in person and by phone</span></div>
+      <div class="stat"><em class="stage">0 → 1</em><strong>156k+</strong><span>reports generated with Magic Reports</span></div>
+      <div class="stat"><em class="stage">1 → 10</em><strong>800k+</strong><span>AI scribe recordings a month, up from 800 when I joined in 2024</span></div>
+      <div class="stat"><em class="stage">10 → 100</em><strong>£10m+</strong><span>contract revenue on GoCardless payment flows I migrated. Also helped launch GC Embed (£12m+).</span></div>
+      </div>
     </section>
 
     <section class="setlist" aria-labelledby="setlist-title">
@@ -49,6 +55,12 @@
       <div class="wave" id="wave" aria-hidden="true"></div>
       <div class="wave-years" aria-hidden="true"><span>2018</span><span>2020</span><span>2022</span><span>2024</span><span>now playing</span></div>
 
+      <div class="now-playing">
+        <button type="button" class="play-btn" id="play" aria-pressed="false" aria-controls="player"><span class="play-icon" aria-hidden="true">▶</span> <span class="play-label">Play the papaya song</span></button>
+        <span class="np-track">Brasilian Skies · Masayoshi Takanaka</span>
+        <div class="player" id="player" hidden></div>
+      </div>
+
       <ol class="tracks" reversed>
         <li>
           <details class="track" data-year="2026.95" open>
@@ -59,7 +71,7 @@
             </summary>
             <ul class="notes">
               <li>Took real-time interpretation from idea through RFC to production in five weeks, with an AI cascade pipeline (STT → LLM → TTS).</li>
-              <li>Now serving 35,000+ minutes a month in 40+ languages, over the web and Twilio telephony.</li>
+              <li>Now serving 40,000+ minutes a month in 50+ languages, in person over the web and by phone through Twilio telephony.</li>
               <li>Grew it from nothing to 1,600+ conversations a month across 74 organisations in the UK and US. It is now part of Beam's core subscription.</li>
               <li>Case studies across organisations: average interpreter wait time dropped from 4.6 days to zero, at over 70% lower cost per hour. 86% rated it at least as accurate as a human interpreter.</li>
               <li>Shipped real-time audio enhancement and live scoring with ai-coustics, raising positive product feedback to ~90%.</li>
@@ -128,11 +140,11 @@
           <details class="track" data-year="2021.4">
             <summary>
               <span class="n">04</span>
-              <span class="t">GC Embed: £12m+ through a product I launched <em>Software Engineer I → II → III · GoCardless</em></span>
+              <span class="t">GC Embed: £12m+ through a product I helped launch <em>Software Engineer I → II → III · GoCardless</em></span>
               <span class="y">2021</span>
             </summary>
             <ul class="notes">
-              <li>Designed and launched GC Embed, a white-label payments product processing £12m+. Led delivery across the stack, infrastructure and SDKs.</li>
+              <li>Helped design and launch GC Embed, a white-label payments product processing £12m+. Led delivery across the stack, infrastructure and SDKs.</li>
               <li>Made onboarding flows up to 80% faster, improved observability and contributed to MFA.</li>
               <li>Migrated core payment APIs and led payment-flow migrations supporting tens of millions in contract revenue.</li>
             </ul>
